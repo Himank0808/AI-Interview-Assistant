@@ -6,7 +6,7 @@ This is a project I built as a fresher to explore how AI can help in technical i
 
 ## Live Demo
 
-[Visit the app](https://ai-interview-assiatant.vercel.app/)
+[Visit the app](https://mellifluous-snickerdoodle-5acbc0.netlify.app/)
 
 ---
 
